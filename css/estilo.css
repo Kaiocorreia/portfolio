@@ -484,3 +484,57 @@ main {
 .contatos a {
   overflow-wrap: anywhere;
 }
+
+/* ---------- Contato ---------- */
+
+.contatos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--esp-3);
+  margin: 0 0 var(--esp-5);
+  padding: 0;
+  list-style: none;
+}
+
+.contatos li {
+  flex: 1 1 15rem;
+  padding: var(--esp-4);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background-color: var(--cor-superficie);
+}
+
+.contato-rotulo {
+  display: block;
+  margin-bottom: var(--esp-1);
+  font-family: var(--fonte-mono);
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cor-texto-suave);
+}
+
+.contatos a {
+  font-weight: 600;
+}
+
+.voltar-topo {
+  font-weight: 600;
+}
+
+.voltar-topo::before {
+  content: "↑ ";
+}
+
+/* ---------- Rodapé ---------- */
+
+.rodape {
+  padding: var(--esp-5) 0;
+  background-color: var(--cor-escura);
+  color: var(--cor-sobre-escura);
+  text-align: center;
+}
+
+.rodape p {
+  margin: 0;
+}
