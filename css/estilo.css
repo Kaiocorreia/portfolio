@@ -19,6 +19,7 @@
   --cor-sobre-escura: #f6f4ef;
   --cor-destaque-sobre-escura: #5eead4;
   --cor-foco: #c2410c;
+  --cor-foco-sobre-escura: #fdba74;
 
   /* Tipografia */
   --fonte-titulo: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
@@ -514,10 +515,7 @@ main {
   color: var(--cor-texto-suave);
 }
 
-.contatos a {
-  font-weight: 600;
-}
-
+.contatos a,
 .voltar-topo {
   font-weight: 600;
 }
@@ -598,5 +596,35 @@ main {
   .acoes .botao {
     flex: 1 1 100%;
     text-align: center;
+  }
+}
+
+/* ---------- Acessibilidade: foco visível e movimento ---------- */
+
+a:focus-visible {
+  outline: 3px solid var(--cor-foco);
+  outline-offset: 3px;
+  border-radius: 0.25rem;
+}
+
+/* Sobre fundos escuros, o contorno de foco usa um tom claro */
+.apresentacao a:focus-visible,
+.rodape a:focus-visible,
+.pular-conteudo:focus-visible {
+  outline-color: var(--cor-foco-sobre-escura);
+}
+
+.menu a:focus-visible,
+.botao:focus-visible {
+  border-radius: var(--raio);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
