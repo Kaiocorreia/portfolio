@@ -538,3 +538,65 @@ main {
 .rodape p {
   margin: 0;
 }
+
+/* ---------- Responsividade ---------- */
+
+/* Tablets e celulares */
+@media (max-width: 768px) {
+  .topo-conteudo {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding-top: var(--esp-2);
+    padding-bottom: var(--esp-2);
+  }
+
+  .menu ul {
+    gap: 0;
+    margin-left: calc(-1 * var(--esp-2));
+  }
+
+  .menu a {
+    padding: var(--esp-1) var(--esp-2);
+    font-size: 0.875rem;
+  }
+
+  section[id] {
+    scroll-margin-top: 6rem;
+  }
+
+  .apresentacao,
+  .secao {
+    padding: var(--esp-6) 0;
+  }
+
+  .sobre {
+    flex-direction: column;
+    gap: var(--esp-4);
+  }
+
+  .sobre-foto {
+    width: 140px;
+  }
+}
+
+/* Celulares pequenos (a partir de 360px) */
+@media (max-width: 480px) {
+  body {
+    font-size: 1rem;
+  }
+
+  .container {
+    padding: 0 var(--esp-3);
+  }
+
+  .card,
+  .contatos li {
+    padding: var(--esp-3);
+  }
+
+  .acoes .botao {
+    flex: 1 1 100%;
+    text-align: center;
+  }
+}
