@@ -330,3 +330,80 @@ main {
 .sobre-texto strong {
   color: var(--cor-texto);
 }
+
+/* ---------- Cartões (usados em formação, conhecimentos e projetos) ---------- */
+
+.card {
+  padding: var(--esp-4);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background-color: var(--cor-superficie);
+}
+
+.card h3 {
+  margin-bottom: var(--esp-3);
+}
+
+/* ---------- Formação ---------- */
+
+.formacao {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--esp-5);
+}
+
+.formacao-bloco {
+  flex: 1 1 20rem;
+}
+
+.secao-alternada .card {
+  background-color: var(--cor-fundo);
+}
+
+.linha-do-tempo {
+  margin: 0 0 var(--esp-5);
+  padding: 0 0 0 var(--esp-4);
+  border-left: 2px solid var(--cor-destaque);
+  list-style: none;
+}
+
+.linha-do-tempo:last-child {
+  margin-bottom: 0;
+}
+
+.linha-do-tempo > li {
+  position: relative;
+  color: var(--cor-texto-suave);
+}
+
+/* Marcador redondo sobre a linha vertical */
+.linha-do-tempo > li::before {
+  content: "";
+  position: absolute;
+  top: 0.45em;
+  left: calc(-1 * var(--esp-4) - 7px);
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--cor-destaque);
+  border-radius: 50%;
+  background-color: var(--cor-superficie);
+}
+
+.linha-do-tempo strong {
+  color: var(--cor-texto);
+}
+
+.lista-marcada {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lista-marcada li {
+  padding: var(--esp-2) 0;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.lista-marcada li:last-child {
+  border-bottom: 0;
+}
