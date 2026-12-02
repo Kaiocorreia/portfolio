@@ -110,3 +110,42 @@ a:hover {
   background-color: var(--cor-destaque-claro);
   color: var(--cor-texto);
 }
+
+/* ---------- Utilitários e layout geral ---------- */
+
+.container {
+  width: 100%;
+  max-width: var(--largura-max);
+  margin: 0 auto;
+  padding: 0 var(--esp-4);
+}
+
+/* Esconde o elemento na tela, mas mantém para leitores de tela */
+.visualmente-oculto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Link "pular para o conteúdo": só aparece quando recebe foco pelo teclado */
+.pular-conteudo {
+  position: absolute;
+  top: var(--esp-2);
+  left: var(--esp-2);
+  z-index: 100;
+  padding: var(--esp-2) var(--esp-3);
+  border-radius: var(--raio);
+  background-color: var(--cor-escura);
+  color: var(--cor-sobre-escura);
+  transform: translateY(-200%);
+}
+
+.pular-conteudo:focus {
+  transform: translateY(0);
+}

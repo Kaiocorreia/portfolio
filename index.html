@@ -16,223 +16,263 @@
 
 <body>
 
-  <header>
-    <h1>Kaio Correia</h1>
-    <p><strong>Análise e Desenvolvimento de Sistemas</strong> — FAESA Centro Universitário<br>
-      <em>4º período</em></p>
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
 
-    <nav>
-      <h2>Navegação</h2>
-      <ul>
-        <li><a href="#sobre">Sobre mim</a></li>
-        <li><a href="#formacao">Formação</a></li>
-        <li><a href="#conhecimentos">Conhecimentos</a></li>
-        <li><a href="#projetos">Projetos e experiências</a></li>
-        <li><a href="#contato">Contato</a></li>
-      </ul>
-    </nav>
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a class="marca" href="#inicio">Kaio Correia</a>
+
+      <nav class="menu">
+        <h2 class="visualmente-oculto">Navegação</h2>
+        <ul>
+          <li><a href="#sobre">Sobre mim</a></li>
+          <li><a href="#formacao">Formação</a></li>
+          <li><a href="#conhecimentos">Conhecimentos</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <hr>
+  <main id="conteudo">
 
-  <main>
-
-    <section id="sobre">
-      <h2>Sobre mim</h2>
-
-      <img src="img/foto.png" width="180" height="180"
-        alt="Avatar do perfil de Kaio Correia no GitHub, estudante de Análise e Desenvolvimento de Sistemas na FAESA">
-
-      <p>
-        Sou estudante de <strong>Análise e Desenvolvimento de Sistemas</strong> na FAESA Centro
-        Universitário, em Vitória (ES), e curso o <strong>4º período</strong>, que conclui a
-        graduação. Tenho interesse por desenvolvimento web,
-        análise de dados e computação em nuvem — áreas que venho explorando tanto nas disciplinas
-        quanto em projetos práticos, como o AtmosMetrics, uma plataforma de monitoramento
-        socioambiental construída em equipe com arquitetura conteinerizada.
-      </p>
-      <p>
-        Gosto de trabalhar em projetos que unem back-end, banco de dados e visualização de
-        informação, e venho me aprofundando em Docker, APIs e serviços de nuvem. Este portfólio
-        é o primeiro passo de um espaço que pretendo manter e evoluir ao longo do curso.
-      </p>
+    <section id="inicio" class="apresentacao">
+      <div class="container">
+        <p class="rotulo">Portfólio pessoal</p>
+        <h1>Kaio Correia</h1>
+        <p class="apresentacao-curso">
+          <strong>Análise e Desenvolvimento de Sistemas</strong> — FAESA Centro Universitário<br>
+          <em>4º período</em>
+        </p>
+        <p class="apresentacao-resumo">
+          Desenvolvimento web, banco de dados e computação em nuvem.
+        </p>
+        <div class="acoes">
+          <a class="botao" href="#projetos">Ver projetos</a>
+          <a class="botao botao-contorno" href="#contato">Entrar em contato</a>
+        </div>
+      </div>
     </section>
 
-    <hr>
+    <section id="sobre" class="secao">
+      <div class="container">
+        <h2>Sobre mim</h2>
 
-    <section id="formacao">
-      <h2>Formação</h2>
+        <div class="sobre">
+          <img class="sobre-foto" src="img/foto.png" width="180" height="180"
+            alt="Avatar do perfil de Kaio Correia no GitHub, estudante de Análise e Desenvolvimento de Sistemas na FAESA">
 
-      <h3>Ensino Superior</h3>
-      <ul>
-        <li>
-          <strong>Análise e Desenvolvimento de Sistemas</strong> — FAESA Centro Universitário,
-          Vitória/ES<br>
-          Início em <strong>2025</strong> — conclusão prevista para <strong>2026</strong><br>
-          Em andamento: <strong>4º período</strong>, o último do curso
-        </li>
-      </ul>
-
-      <h3>Ensino Médio</h3>
-      <ul>
-        <li>
-          <strong>Instituto Federal do Espírito Santo (Ifes)</strong> — Campus Viana, Viana/ES<br>
-          Concluído em <strong>2022</strong>
-        </li>
-      </ul>
-
-      <h3>Disciplinas e conteúdos cursados</h3>
-      <ul>
-        <li>Linguagem de Programação Orientada a Objetos (Java)</li>
-        <li>Sistemas Distribuídos em Nuvem (Microsoft Azure)</li>
-        <li>Projeto Integrador III — desenvolvimento de sistema web em equipe</li>
-        <li>Desenvolvimento Web — HTML, CSS e JavaScript</li>
-        <li>Banco de Dados — modelagem e SQL</li>
-      </ul>
+          <div class="sobre-texto">
+            <p>
+              Sou estudante de <strong>Análise e Desenvolvimento de Sistemas</strong> na FAESA Centro
+              Universitário, em Vitória (ES), e curso o <strong>4º período</strong>, que conclui a
+              graduação. Tenho interesse por desenvolvimento web,
+              análise de dados e computação em nuvem — áreas que venho explorando tanto nas disciplinas
+              quanto em projetos práticos, como o AtmosMetrics, uma plataforma de monitoramento
+              socioambiental construída em equipe com arquitetura conteinerizada.
+            </p>
+            <p>
+              Gosto de trabalhar em projetos que unem back-end, banco de dados e visualização de
+              informação, e venho me aprofundando em Docker, APIs e serviços de nuvem. Este portfólio
+              é o primeiro passo de um espaço que pretendo manter e evoluir ao longo do curso.
+            </p>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <hr>
+    <section id="formacao" class="secao secao-alternada">
+      <div class="container">
+        <h2>Formação</h2>
 
-    <section id="conhecimentos">
-      <h2>Conhecimentos</h2>
+        <div class="formacao">
+          <div class="formacao-bloco">
+            <h3>Ensino Superior</h3>
+            <ul class="linha-do-tempo">
+              <li>
+                <strong>Análise e Desenvolvimento de Sistemas</strong> — FAESA Centro Universitário,
+                Vitória/ES<br>
+                Início em <strong>2025</strong> — conclusão prevista para <strong>2026</strong><br>
+                Em andamento: <strong>4º período</strong>, o último do curso
+              </li>
+            </ul>
 
-      <h3>Linguagens</h3>
-      <ul>
-        <li>Java</li>
-        <li>Python</li>
-        <li>JavaScript</li>
-        <li>HTML</li>
-        <li>SQL</li>
-      </ul>
+            <h3>Ensino Médio</h3>
+            <ul class="linha-do-tempo">
+              <li>
+                <strong>Instituto Federal do Espírito Santo (Ifes)</strong> — Campus Viana, Viana/ES<br>
+                Concluído em <strong>2022</strong>
+              </li>
+            </ul>
+          </div>
 
-      <h3>Frameworks e bibliotecas</h3>
-      <ul>
-        <li>FastAPI</li>
-        <li>React</li>
-        <li>Vite</li>
-      </ul>
-
-      <h3>Ferramentas e plataformas</h3>
-      <ul>
-        <li>Git e GitHub</li>
-        <li>Docker e Docker Compose</li>
-        <li>PostgreSQL e pgAdmin</li>
-        <li>Microsoft Azure</li>
-        <li>Visual Studio Code e Eclipse IDE</li>
-      </ul>
-
-      <h3>Idiomas</h3>
-      <ul>
-        <li>Português — nativo</li>
-        <li>Inglês — básico</li>
-      </ul>
+          <div class="formacao-bloco card">
+            <h3>Disciplinas e conteúdos cursados</h3>
+            <ul class="lista-marcada">
+              <li>Linguagem de Programação Orientada a Objetos (Java)</li>
+              <li>Sistemas Distribuídos em Nuvem (Microsoft Azure)</li>
+              <li>Projeto Integrador III — desenvolvimento de sistema web em equipe</li>
+              <li>Desenvolvimento Web — HTML, CSS e JavaScript</li>
+              <li>Banco de Dados — modelagem e SQL</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <hr>
+    <section id="conhecimentos" class="secao">
+      <div class="container">
+        <h2>Conhecimentos</h2>
 
-    <section id="projetos">
-      <h2>Projetos e experiências</h2>
+        <div class="grupo-cards">
+          <div class="card">
+            <h3>Linguagens</h3>
+            <ul class="etiquetas">
+              <li>Java</li>
+              <li>Python</li>
+              <li>JavaScript</li>
+              <li>HTML</li>
+              <li>SQL</li>
+            </ul>
+          </div>
 
-      <article>
-        <h3>AtmosMetrics — Monitoramento Socioambiental Global</h3>
-        <p>
-          <em>Projeto Integrador III — trabalho em equipe</em>
-        </p>
-        <p>
-          Plataforma web que integra dados de focos de calor do INPE, clima global do Open-Meteo e
-          qualidade do ar do OpenWeatherMap, apresentando tudo em um dashboard com mapas
-          interativos, rankings e indicadores em tempo real. O sistema é dividido em quatro
-          contêineres orquestrados por Docker Compose: front-end em React com Vite, back-end em
-          FastAPI, banco PostgreSQL e painel pgAdmin.
-        </p>
-        <p>
-          <strong>Minha participação:</strong> fui responsável pela camada de dados do projeto.
-          Modelei o banco em <em>Star Schema</em>, com tabelas de dimensão e de fato, escrevi o
-          script SQL de criação do esquema e a carga inicial com os satélites do INPE e as
-          localidades monitoradas, implementei os modelos ORM em SQLAlchemy das dimensões e
-          documentei a estrutura do banco para o restante da equipe.
-        </p>
-        <p>
-          Repositório:
-          <a href="https://github.com/Kaiocorreia/AtmosMetrics-Projeto-Integrador-III">
-            github.com/Kaiocorreia/AtmosMetrics-Projeto-Integrador-III
-          </a>
-        </p>
-      </article>
+          <div class="card">
+            <h3>Frameworks e bibliotecas</h3>
+            <ul class="etiquetas">
+              <li>FastAPI</li>
+              <li>React</li>
+              <li>Vite</li>
+            </ul>
+          </div>
 
-      <article>
-        <h3>CloudBooks — Aplicação em nuvem no Microsoft Azure</h3>
-        <p>
-          <em>Disciplina de Sistemas Distribuídos em Nuvem</em>
-        </p>
-        <p>
-          Laboratório prático de provisionamento e publicação de uma aplicação na nuvem da
-          Microsoft, envolvendo criação dos recursos pelo Azure Cloud Shell, scripts de deploy e
-          documentação do processo.
-        </p>
-      </article>
+          <div class="card">
+            <h3>Ferramentas e plataformas</h3>
+            <ul class="etiquetas">
+              <li>Git e GitHub</li>
+              <li>Docker e Docker Compose</li>
+              <li>PostgreSQL e pgAdmin</li>
+              <li>Microsoft Azure</li>
+              <li>Visual Studio Code e Eclipse IDE</li>
+            </ul>
+          </div>
 
-      <article>
-        <h3>Sistema de gestão de funcionários em Java</h3>
-        <p>
-          <em>Disciplina de Programação Orientada a Objetos</em>
-        </p>
-        <p>
-          Aplicação de console que modela diferentes tipos de vínculo de trabalho (CLT e
-          freelancer) usando herança, classes abstratas e polimorfismo para calcular a
-          remuneração de cada categoria.
-        </p>
-      </article>
-
-      <article>
-        <h3>Portfólio pessoal em HTML</h3>
-        <p>
-          <em>Trabalho da Unidade 1 — Desenvolvimento Web</em>
-        </p>
-        <p>
-          Esta própria página: um documento escrito apenas com HTML semântico, versionado no
-          GitHub e publicado pelo GitHub Pages. Nas próximas unidades receberá estilização com CSS
-          e interatividade com JavaScript.
-        </p>
-      </article>
+          <div class="card">
+            <h3>Idiomas</h3>
+            <ul class="etiquetas">
+              <li>Português — nativo</li>
+              <li>Inglês — básico</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <hr>
+    <section id="projetos" class="secao secao-alternada">
+      <div class="container">
+        <h2>Projetos e experiências</h2>
 
-    <section id="contato">
-      <h2>Contato</h2>
+        <div class="grupo-cards">
+          <article class="card projeto projeto-destaque">
+            <h3>AtmosMetrics — Monitoramento Socioambiental Global</h3>
+            <p class="projeto-contexto">
+              <em>Projeto Integrador III — trabalho em equipe</em>
+            </p>
+            <p>
+              Plataforma web que integra dados de focos de calor do INPE, clima global do Open-Meteo e
+              qualidade do ar do OpenWeatherMap, apresentando tudo em um dashboard com mapas
+              interativos, rankings e indicadores em tempo real. O sistema é dividido em quatro
+              contêineres orquestrados por Docker Compose: front-end em React com Vite, back-end em
+              FastAPI, banco PostgreSQL e painel pgAdmin.
+            </p>
+            <p>
+              <strong>Minha participação:</strong> fui responsável pela camada de dados do projeto.
+              Modelei o banco em <em>Star Schema</em>, com tabelas de dimensão e de fato, escrevi o
+              script SQL de criação do esquema e a carga inicial com os satélites do INPE e as
+              localidades monitoradas, implementei os modelos ORM em SQLAlchemy das dimensões e
+              documentei a estrutura do banco para o restante da equipe.
+            </p>
+            <p class="projeto-link">
+              Repositório:
+              <a href="https://github.com/Kaiocorreia/AtmosMetrics-Projeto-Integrador-III">
+                github.com/Kaiocorreia/AtmosMetrics-Projeto-Integrador-III
+              </a>
+            </p>
+          </article>
 
-      <ul>
-        <li>
-          E-mail:
-          <a href="mailto:kakaio.c1@gmail.com">kakaio.c1@gmail.com</a>
-        </li>
-        <li>
-          GitHub:
-          <a href="https://github.com/Kaiocorreia">github.com/Kaiocorreia</a>
-        </li>
-        <li>
-          LinkedIn:
-          <a href="https://www.linkedin.com/in/Kaio_Correia">
-            linkedin.com/in/Kaio_Correia
-          </a>
-        </li>
-      </ul>
+          <article class="card projeto">
+            <h3>CloudBooks — Aplicação em nuvem no Microsoft Azure</h3>
+            <p class="projeto-contexto">
+              <em>Disciplina de Sistemas Distribuídos em Nuvem</em>
+            </p>
+            <p>
+              Laboratório prático de provisionamento e publicação de uma aplicação na nuvem da
+              Microsoft, envolvendo criação dos recursos pelo Azure Cloud Shell, scripts de deploy e
+              documentação do processo.
+            </p>
+          </article>
 
-      <p><a href="#sobre">Voltar ao início</a></p>
+          <article class="card projeto">
+            <h3>Sistema de gestão de funcionários em Java</h3>
+            <p class="projeto-contexto">
+              <em>Disciplina de Programação Orientada a Objetos</em>
+            </p>
+            <p>
+              Aplicação de console que modela diferentes tipos de vínculo de trabalho (CLT e
+              freelancer) usando herança, classes abstratas e polimorfismo para calcular a
+              remuneração de cada categoria.
+            </p>
+          </article>
+
+          <article class="card projeto">
+            <h3>Portfólio pessoal em HTML</h3>
+            <p class="projeto-contexto">
+              <em>Trabalho da Unidade 1 — Desenvolvimento Web</em>
+            </p>
+            <p>
+              Esta própria página: um documento escrito apenas com HTML semântico, versionado no
+              GitHub e publicado pelo GitHub Pages. Nas próximas unidades receberá estilização com CSS
+              e interatividade com JavaScript.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="secao">
+      <div class="container">
+        <h2>Contato</h2>
+
+        <ul class="contatos">
+          <li>
+            <span class="contato-rotulo">E-mail</span>
+            <a href="mailto:kakaio.c1@gmail.com">kakaio.c1@gmail.com</a>
+          </li>
+          <li>
+            <span class="contato-rotulo">GitHub</span>
+            <a href="https://github.com/Kaiocorreia">github.com/Kaiocorreia</a>
+          </li>
+          <li>
+            <span class="contato-rotulo">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/Kaio_Correia">linkedin.com/in/Kaio_Correia</a>
+          </li>
+        </ul>
+
+        <p><a class="voltar-topo" href="#inicio">Voltar ao início</a></p>
+      </div>
     </section>
 
   </main>
 
-  <hr>
-
-  <footer>
-    <p>
-      <small>
-        Página desenvolvida por Kaio Correia com HTML puro, sem CSS ou JavaScript —
-        Trabalho da Unidade 1, FAESA Centro Universitário, 2026.
-      </small>
-    </p>
+  <footer class="rodape">
+    <div class="container">
+      <p>
+        <small>
+          Página desenvolvida por Kaio Correia com HTML puro, sem CSS ou JavaScript —
+          Trabalho da Unidade 1, FAESA Centro Universitário, 2026.
+        </small>
+      </p>
+    </div>
   </footer>
 
 </body>
