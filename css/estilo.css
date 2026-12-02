@@ -306,3 +306,27 @@ main {
   letter-spacing: 0.08em;
   color: var(--cor-destaque);
 }
+
+/* ---------- Sobre mim ---------- */
+
+.sobre {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--esp-5);
+}
+
+.sobre-foto {
+  flex-shrink: 0;
+  border: 4px solid var(--cor-superficie);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--cor-destaque);
+}
+
+.sobre-texto {
+  max-width: 42rem;
+  color: var(--cor-texto-suave);
+}
+
+.sobre-texto strong {
+  color: var(--cor-texto);
+}
