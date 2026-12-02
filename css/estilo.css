@@ -208,3 +208,101 @@ a:hover {
 section[id] {
   scroll-margin-top: 4.5rem;
 }
+
+/* ---------- Apresentação (identificação) ---------- */
+
+.apresentacao {
+  padding: var(--esp-7) 0;
+  background-color: var(--cor-escura);
+  color: var(--cor-sobre-escura);
+}
+
+.apresentacao h1 {
+  margin-bottom: var(--esp-4);
+}
+
+.rotulo {
+  margin-bottom: var(--esp-3);
+  font-family: var(--fonte-mono);
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cor-destaque-sobre-escura);
+}
+
+.apresentacao-curso {
+  font-size: 1.125rem;
+}
+
+.apresentacao-curso em {
+  color: var(--cor-destaque-sobre-escura);
+}
+
+.apresentacao-resumo {
+  max-width: 36rem;
+  margin-bottom: var(--esp-5);
+  font-size: 1.25rem;
+}
+
+/* ---------- Botões ---------- */
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--esp-3);
+}
+
+.botao {
+  display: inline-block;
+  padding: var(--esp-3) var(--esp-4);
+  border: 2px solid var(--cor-destaque-sobre-escura);
+  border-radius: var(--raio);
+  background-color: var(--cor-destaque-sobre-escura);
+  color: var(--cor-escura);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.botao:hover {
+  background-color: var(--cor-sobre-escura);
+  border-color: var(--cor-sobre-escura);
+  color: var(--cor-escura);
+}
+
+.botao-contorno {
+  background-color: transparent;
+  color: var(--cor-sobre-escura);
+}
+
+/* ---------- Seções ---------- */
+
+.secao {
+  padding: var(--esp-7) 0;
+}
+
+.secao-alternada {
+  background-color: var(--cor-superficie);
+  border-top: 1px solid var(--cor-borda);
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+/* Numeração automática dos títulos das seções: 01, 02, 03... */
+main {
+  counter-reset: secao;
+}
+
+.secao h2 {
+  margin-bottom: var(--esp-5);
+}
+
+.secao h2::before {
+  counter-increment: secao;
+  content: "0" counter(secao);
+  display: block;
+  margin-bottom: var(--esp-1);
+  font-family: var(--fonte-mono);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--cor-destaque);
+}
