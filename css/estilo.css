@@ -407,3 +407,33 @@ main {
 .lista-marcada li:last-child {
   border-bottom: 0;
 }
+
+/* ---------- Conhecimentos ---------- */
+
+.grupo-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--esp-4);
+}
+
+.grupo-cards > .card {
+  flex: 1 1 15rem;
+}
+
+.etiquetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--esp-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.etiquetas li {
+  padding: var(--esp-1) var(--esp-3);
+  border-radius: 999px;
+  background-color: var(--cor-destaque-claro);
+  color: var(--cor-destaque-escuro);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
